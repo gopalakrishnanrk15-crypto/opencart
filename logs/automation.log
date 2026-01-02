@@ -1,0 +1,36 @@
+2026-01-02 09:00:14 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-02 09:00:14 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-02 09:00:15 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-02 09:00:15 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-02 09:00:15 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-01-02 09:00:16 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-01-02 09:01:36 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-02 09:01:36 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-02 09:01:37 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-02 09:01:37 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-02 09:01:37 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-01-02 09:01:38 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-01-02 09:03:12 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-02 09:03:12 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-02 09:03:13 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-02 09:03:13 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-02 09:03:14 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-01-02 09:03:14 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-01-02 10:30:26 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-02 10:30:26 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-02 10:30:26 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-02 10:30:26 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-02 10:30:29 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-01-02 10:30:29 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-01-02 10:33:39 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-02 10:33:40 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-02 10:33:40 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-02 10:33:40 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-02 10:33:41 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-01-02 10:33:41 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-01-02 10:34:39 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-02 10:34:39 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-02 10:34:40 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-02 10:34:40 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-02 10:34:40 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-01-02 10:34:41 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
